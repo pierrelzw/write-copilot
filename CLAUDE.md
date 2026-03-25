@@ -28,9 +28,9 @@ project-root/
 │  └─ failure_taxonomy.md           # 失败模式标签词典
 ├─ style/
 │  ├─ voice_profile.example.md      # 文风画像模板
-│  ├─ voice_profile.md              # 用户文风画像（gitignored）
+│  ├─ voice_profile.md              # 用户文风画像
 │  ├─ rewrite_pairs.example.md      # 改写示例对模板
-│  └─ rewrite_pairs.md             # 改写示例对（gitignored）
+│  └─ rewrite_pairs.md             # 改写示例对
 ├─ articles/
 │  └─ <article-slug>/
 │     ├─ topic_card.md              # 任务定义卡
