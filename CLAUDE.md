@@ -193,7 +193,13 @@ module 对应目录/功能：`skills`、`standards`、`style`、`config`
 
 ---
 
-## 8. Failure Taxonomy 更新规则
+## 8. README 维护规则
+
+当 skills（`.claude/commands/`）、`standards/`、`style/`、`CLAUDE.md`、`SPEC.md` 等系统级文件发生变更时，需检查 `README.md` 中受影响的内容是否需要同步更新。如需更新，将 README 变更与原变更一起 commit。
+
+---
+
+## 9. Failure Taxonomy 更新规则
 
 - review 先用临时标签记录
 - retrospective 汇总后由系统提出更新建议
