@@ -40,6 +40,10 @@ description: "在不突破证据边界的前提下，将稿件改写为更接近
 - 检查过渡是否自然
 - 检查改写是否引入了新的判断或因果
 
+### Step 3.5：对照 voice_profile 避免用词检查
+
+通读改写结果，对照 voice_profile 中"避免用词"部分，检查是否残留不符合画像的用词或语气。
+
 ### Step 4：写入文件
 
 写入 `articles/<slug>/article.md`，然后 git commit：
