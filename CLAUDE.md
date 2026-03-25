@@ -200,7 +200,13 @@ module 对应目录/功能：`skills`、`standards`、`style`、`config`
 
 ---
 
-## 9. Failure Taxonomy 更新规则
+## 9. Slug 查找规则
+
+当 skill 未指定 article-slug 时，取 `articles/` 下按文件修改时间最近的子目录。如果 `articles/` 为空，提示用户先运行 `/brief`。
+
+---
+
+## 10. Failure Taxonomy 更新规则
 
 - review 先用临时标签记录
 - retrospective 汇总后由系统提出更新建议

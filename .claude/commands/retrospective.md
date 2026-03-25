@@ -54,7 +54,7 @@ description: "回顾写作流程，提出系统级优化建议。用法：/retro
 写入 `retrospectives/YYYY-MM-DD_<slug>.md`，然后 git commit：
 ```
 git add retrospectives/YYYY-MM-DD_<slug>.md
-git commit -m "article(<slug>): retrospective — 系统回顾"
+git commit -m "retrospective(<slug>): 系统回顾"
 ```
 
 ## 约束
