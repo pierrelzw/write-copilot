@@ -1,0 +1,18 @@
+{
+  "tasks": [
+    {
+      "id": "dice-sampling",
+      "promptFiles": ["prompts/01-infographic-dice-sampling.md"],
+      "image": "01-infographic-dice-sampling.png",
+      "ar": "16:9",
+      "quality": "normal"
+    },
+    {
+      "id": "temperature-effect",
+      "promptFiles": ["prompts/02-infographic-temperature-effect.md"],
+      "image": "02-infographic-temperature-effect.png",
+      "ar": "16:9",
+      "quality": "normal"
+    }
+  ]
+}
