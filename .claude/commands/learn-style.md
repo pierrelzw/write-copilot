@@ -1,5 +1,5 @@
 ---
-description: "从用户提供的文章中提取文风特征，生成或更新 voice_profile.md 和 rewrite_pairs.md。用法：/learn-style <文章路径或URL...> [--reset]"
+description: "从用户提供的文章中提取文风特征，生成或更新 voice_profile.md 和 rewrite_pairs.md。用法：/learn-style <文章路径、文件夹或URL...> [--reset]"
 ---
 
 # /learn-style — 从文章中学习用户文风
@@ -14,6 +14,7 @@ description: "从用户提供的文章中提取文风特征，生成或更新 vo
 
 - **文章来源**（至少 1 篇，建议 3-5 篇）：
   - 本地文件路径（如 `~/articles/my-post.md`）
+  - 本地文件夹路径（如 `articles/samples/`）——自动读取文件夹内所有 `.md` 和 `.txt` 文件作为输入文章
   - URL（如 `https://example.com/article`）
   - 如果用户没提供路径或 URL，询问用户：可以粘贴文章内容，也可以提供文件路径或链接
 - **`--reset`**：可选。加上则忽略现有 style 文件，从零生成
@@ -31,7 +32,7 @@ description: "从用户提供的文章中提取文风特征，生成或更新 vo
 
 ### Step 0：收集文章
 
-1. 逐一读取用户提供的文章（文件用 Read，URL 用 WebFetch）
+1. 解析用户提供的来源。如果是文件夹路径，用 Glob 匹配 `*.md` 和 `*.txt`，将匹配到的文件展开为文件列表。然后逐一读取所有文章（文件用 Read，URL 用 WebFetch）
 2. 如果文章少于 3 篇，**必须明确告知用户**："当前仅基于 N 篇文章分析，样本量有限，部分特征可能是该篇文章的特定话题需要而非通用风格。建议补充更多文章后重新运行。" 同时在生成的 voice_profile.md 头部 blockquote 中标注此告警。
 3. 如果某篇文章无法读取，报告错误并继续处理其余文章
 
