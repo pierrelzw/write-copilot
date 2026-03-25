@@ -143,13 +143,14 @@ skill 应支持以下调用方式：
 ## 5.2 文章级文件（lite）
 
 - `topic_card.md`
+- `article_raw.md`
 - `article.md`
 - `review.md`
 
 说明：
 
-- 轻量模式下不强制单独落盘 `evidence_map.md`、`outline.md`、`article_raw.md`
-- 这些判断和组织动作仍应在 skill 内部完成，只是不都作为显式中间文件保留
+- 轻量模式下不强制单独落盘 `evidence_map.md`、`outline.md`
+- 这些判断和组织动作仍应在 skill 内部完成，只是不作为显式中间文件保留
 
 ## 5.3 系统级文件
 
@@ -219,9 +220,9 @@ project-root/
 
 ### 行为要求
 
-1. 先判断输入是否足够定义任务
-2. 如果不够，优先提出必要澄清问题
-3. 先给出 `topic_card` 建议版本
+1. 分析用户输入，提出 2-3 个差异化的选题角度（proposals）供用户选择或调整
+2. 根据用户选择，通过澄清问题逐步收敛任务边界（核心问题范围、排除边界、风险点）
+3. 信息充分后，生成 `topic_card` 建议版本
 4. 在得到确认后再写入 `topic_card.md`
 
 ### `topic_card.md` 最低应包含
@@ -348,8 +349,7 @@ project-root/
 
 ### 输出（lite）
 
-* 可直接生成 `article.md`，或先生成内存中的 raw 稿再输出 `article.md`
-* 但不强制落盘 `article_raw.md`
+* `article_raw.md`
 
 ### 核心要求
 
@@ -368,8 +368,7 @@ project-root/
 
 ### 输入
 
-* standard：`article_raw.md`
-* lite：当前工作稿（可来自 `/draft` 的直接输出）
+* `article_raw.md`
 * `style/voice_profile.md`
 * `style/rewrite_pairs.md`
 
@@ -509,7 +508,7 @@ MVP 采用你当前倾向的 session 方案：
 
 1. `topic_card.md`
 2. 内部 evidence/outline 判断
-3. 工作稿生成
+3. `article_raw.md`
 
 ### 8.2 Session B：风格改写
 
@@ -598,6 +597,7 @@ MVP 阶段采用：
 ### lite 模式下建议 commit 点
 
 * `topic_card.md`
+* `article_raw.md`
 * `article.md`
 * `review.md`
 

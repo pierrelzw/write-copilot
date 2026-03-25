@@ -102,7 +102,15 @@ Session C:
   /review --mode lite
 ```
 
-### 4.3 Session 拆分原因
+### 4.3 /brief 的交互模式
+
+`/brief` 是多轮对话过程，不是一次性生成 topic_card：
+
+1. 先提出 2-3 个差异化选题角度（proposals）供用户选择
+2. 根据用户选择，通过澄清问题逐步收敛任务边界
+3. 信息充分后生成 topic_card 建议版本，经用户确认后写入
+
+### 4.4 Session 拆分原因
 
 - Session B（改写）：将内容整合与风格表达隔离，降低前序上下文对风格重写的干扰
 - Session C（审稿）：避免 review 继承生成链条中的"作者惯性"，让审稿视角更独立
