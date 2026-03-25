@@ -51,7 +51,7 @@ description: "明确文章任务定义，生成 topic_card.md。用法：/brief 
 
 ```
 git add articles/<slug>/topic_card.md
-git commit -m "[<slug>] brief: 生成 topic card"
+git commit -m "article(<slug>): brief — 生成 topic card"
 ```
 
 ## topic_card.md 模板

@@ -168,6 +168,7 @@
 project-root/
 ├─ CLAUDE.md                        # 流程编排规则（AI 行为指令）
 ├─ SPEC.md                          # 系统设计规格
+├─ .claude/commands/                # Skill 定义文件（/brief、/review 等）
 ├─ standards/
 │  ├─ evidence_rubric.md            # 证据分级标准（四级）
 │  ├─ review_checklist.md           # 审稿检查清单

@@ -46,7 +46,7 @@ description: "在不突破证据边界的前提下，将稿件改写为更接近
 写入 `articles/<slug>/article.md`，然后 git commit：
 ```
 git add articles/<slug>/article.md
-git commit -m "[<slug>] rewrite: 风格改写完成"
+git commit -m "article(<slug>): rewrite — 风格改写完成"
 ```
 
 ## 红线（不可逾越）

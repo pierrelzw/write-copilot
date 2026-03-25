@@ -10,6 +10,7 @@ description: "整理事实与证据边界，生成 evidence_map.md。仅 standar
 
 1. 从 `$ARGUMENTS` 获取 article-slug，如未指定则查找最近的文章目录
 2. 读取 `articles/<slug>/topic_card.md`，确认存在且 mode 为 `standard`
+   - 如果 topic_card 的推荐 mode 为 `lite`，向用户说明 `/evidence` 仅用于 standard 模式，然后终止
 3. 读取 `standards/evidence_rubric.md` 作为分级标准
 
 ## 工作流程
@@ -41,7 +42,7 @@ description: "整理事实与证据边界，生成 evidence_map.md。仅 standar
 写入 `articles/<slug>/evidence_map.md`，然后 git commit：
 ```
 git add articles/<slug>/evidence_map.md
-git commit -m "[<slug>] evidence: 生成证据地图"
+git commit -m "article(<slug>): evidence — 生成证据地图"
 ```
 
 ## evidence_map.md 模板

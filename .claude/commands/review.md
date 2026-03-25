@@ -65,7 +65,7 @@ description: "审查稿件质量，生成 review.md。用法：/review [article-
 ## Git commit
 ```
 git add articles/<slug>/review.md
-git commit -m "[<slug>] review: 生成审稿报告"
+git commit -m "article(<slug>): review — 生成审稿报告"
 ```
 
 ## 约束

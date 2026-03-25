@@ -29,7 +29,7 @@ description: "生成内容骨架成立的初稿。用法：/draft [article-slug]
 ### Git commit
 ```
 git add articles/<slug>/article_raw.md
-git commit -m "[<slug>] draft: 生成内容初稿"
+git commit -m "article(<slug>): draft — 生成内容初稿"
 ```
 
 ## Lite 模式
@@ -46,7 +46,7 @@ git commit -m "[<slug>] draft: 生成内容初稿"
 ### Git commit
 ```
 git add articles/<slug>/article.md
-git commit -m "[<slug>] draft: 生成文章（lite 模式）"
+git commit -m "article(<slug>): draft — 生成文章（lite 模式）"
 ```
 
 ## 写作原则

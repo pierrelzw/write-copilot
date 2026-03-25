@@ -10,8 +10,9 @@ description: "将任务定义和证据组织成文章提纲，生成 outline.md�
 
 1. 从 `$ARGUMENTS` 获取 article-slug，如未指定则查找最近的文章目录
 2. 读取 `articles/<slug>/topic_card.md`
-3. 读取 `articles/<slug>/evidence_map.md`
-4. 确认两个文件都存在
+3. 确认 topic_card 推荐 mode 为 `standard`。如果为 `lite`，向用户说明 `/outline` 仅用于 standard 模式，然后终止
+4. 读取 `articles/<slug>/evidence_map.md`
+5. 确认两个文件都存在
 
 ## 工作流程
 
@@ -46,7 +47,7 @@ description: "将任务定义和证据组织成文章提纲，生成 outline.md�
 写入 `articles/<slug>/outline.md`，然后 git commit：
 ```
 git add articles/<slug>/outline.md
-git commit -m "[<slug>] outline: 生成文章提纲"
+git commit -m "article(<slug>): outline — 生成文章提纲"
 ```
 
 ## outline.md 模板
