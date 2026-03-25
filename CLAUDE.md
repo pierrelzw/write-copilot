@@ -27,8 +27,10 @@ project-root/
 │  ├─ review_checklist.md           # 审稿检查清单
 │  └─ failure_taxonomy.md           # 失败模式标签词典
 ├─ style/
-│  ├─ voice_profile.md              # 用户文风画像
-│  └─ rewrite_pairs.md             # 改写示例对
+│  ├─ voice_profile.example.md      # 文风画像模板
+│  ├─ voice_profile.md              # 用户文风画像（gitignored）
+│  ├─ rewrite_pairs.example.md      # 改写示例对模板
+│  └─ rewrite_pairs.md             # 改写示例对（gitignored）
 ├─ articles/
 │  └─ <article-slug>/
 │     ├─ topic_card.md              # 任务定义卡
@@ -50,7 +52,7 @@ project-root/
 | 模式         | 适用场景                | 文件产出                                                                    |
 | ---------- | ------------------- | ----------------------------------------------------------------------- |
 | `standard` | 中长稿、高风险、高争议、证据边界要求高 | topic_card → evidence_map → outline → article_raw → article → review |
-| `lite`     | 短稿、低风险、低争议、结构简单     | topic_card → article_raw → article → review                            |
+| `lite`     | 短稿、低风险、低争议、结构简单     | topic_card → article_raw → article → review                           |
 
 ### 3.2 判断规则
 
@@ -63,7 +65,7 @@ project-root/
 - 涉及热点事件，需严格控制证据边界
 - 任务边界本身尚不稳定
 
-否则可采用 `lite`。**判断不明确时，默认偏向 ****`standard`****。**
+否则可采用 `lite`。**判断不明确时，默认偏向 ********`standard`********。**
 
 ### 3.3 调用方式
 

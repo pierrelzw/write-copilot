@@ -15,7 +15,7 @@
 准备 3-5 篇你自己写的文章，运行：
 
 ```
-/learn-style <文章路径1> <文章路径2> ...
+/learn-style <文章路径、文件夹或URL...>
 ```
 
 系统会自动分析你的写作风格，生成 `style/voice_profile.md`（文风画像）和 `style/rewrite_pairs.md`（改写示例对）。
@@ -128,7 +128,7 @@
 ### `/learn-style` — 文风学习
 
 ```
-/learn-style <文章路径或URL...> [--reset]
+/learn-style <文章路径、文件夹或URL...> [--reset]
 ```
 
 - 从用户提供的文章中提取文风特征
@@ -178,8 +178,9 @@ project-root/
 │  ├─ review_checklist.md           # 审稿检查清单
 │  └─ failure_taxonomy.md           # 失败模式标签词典
 ├─ style/
-│  ├─ voice_profile.md              # 用户文风画像（需填写）
-│  └─ rewrite_pairs.md             # 改写示例对（需填写）
+│  ├─ voice_profile.example.md      # 文风画像模板
+│  ├─ voice_profile.md              # 用户文风画像（由 /learn-style 生成，gitignored）
+│  └─ rewrite_pairs.md             # 改写示例对（由 /learn-style 生成，gitignored）
 ├─ articles/
 │  └─ <article-slug>/              # 每篇文章的全部产物
 └─ retrospectives/                  # 流程回顾报告

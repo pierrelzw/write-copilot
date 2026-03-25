@@ -157,8 +157,8 @@ skill 应支持以下调用方式：
 - `standards/evidence_rubric.md`
 - `standards/review_checklist.md`
 - `standards/failure_taxonomy.md`
-- `style/voice_profile.md`
-- `style/rewrite_pairs.md`
+- `style/voice_profile.md`（由 `/learn-style` 生成，gitignored）
+- `style/rewrite_pairs.md`（由 `/learn-style` 生成，gitignored）
 
 ## 5.4 当前不需要的文件
 
@@ -182,8 +182,10 @@ project-root/
 │  ├─ review_checklist.md
 │  └─ failure_taxonomy.md
 ├─ style/
-│  ├─ voice_profile.md
-│  └─ rewrite_pairs.md
+│  ├─ voice_profile.example.md   # 模板
+│  ├─ voice_profile.md           # 用户实际画像（gitignored）
+│  ├─ rewrite_pairs.example.md   # 模板
+│  └─ rewrite_pairs.md           # 用户实际示例对（gitignored）
 ├─ articles/
 │  └─ <article-slug>/
 │     ├─ topic_card.md
