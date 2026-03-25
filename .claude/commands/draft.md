@@ -40,13 +40,13 @@ git commit -m "article(<slug>): draft — 生成内容初稿"
 
 ### 工作流程
 1. 在内部隐式完成证据梳理和结构规划（不落盘）
-2. 直接生成 `articles/<slug>/article.md`
+2. 生成 `articles/<slug>/article_raw.md`
 3. 仍需遵守证据边界原则——lite 不是降低质量标准，而是减少显式中间文件
 
 ### Git commit
 ```
-git add articles/<slug>/article.md
-git commit -m "article(<slug>): draft — 生成文章（lite 模式）"
+git add articles/<slug>/article_raw.md
+git commit -m "article(<slug>): draft — 生成内容初稿（lite 模式）"
 ```
 
 ## 写作原则

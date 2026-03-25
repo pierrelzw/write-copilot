@@ -36,7 +36,7 @@
 | 模式 | 适用场景 | 产出 |
 |---|---|---|
 | `standard` | 中长稿（≥1500 字）、高风险领域、高争议、强因果判断 | topic_card → evidence_map → outline → article_raw → article → review |
-| `lite` | 短稿、低风险、低争议、结构简单 | topic_card → article → review |
+| `lite` | 短稿、低风险、低争议、结构简单 | topic_card → article_raw → article → review |
 
 判断不明确时默认偏向 `standard`。可用 `--mode auto` 让系统自动判断。
 
@@ -129,7 +129,7 @@
 ```
 
 - Standard 前置：topic_card + evidence_map + outline，产出 `article_raw.md`
-- Lite 前置：topic_card，直接产出 `article.md`
+- Lite 前置：topic_card，产出 `article_raw.md`
 - 只负责内容整合，不模仿用户风格
 
 ### `/rewrite-with-style` — 风格改写

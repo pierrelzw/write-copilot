@@ -50,7 +50,7 @@ project-root/
 | 模式         | 适用场景                | 文件产出                                                                    |
 | ---------- | ------------------- | ----------------------------------------------------------------------- |
 | `standard` | 中长稿、高风险、高争议、证据边界要求高 | topic_card → evidence_map → outline → article_raw → article → review |
-| `lite`     | 短稿、低风险、低争议、结构简单     | topic_card → article → review                                          |
+| `lite`     | 短稿、低风险、低争议、结构简单     | topic_card → article_raw → article → review                            |
 
 ### 3.2 判断规则
 
@@ -123,6 +123,7 @@ Session C:
 **Lite 模式 commit 点：**
 
 - `topic_card.md` 生成后
+- `article_raw.md` 生成后
 - `article.md` 生成后
 - `review.md` 生成后
 

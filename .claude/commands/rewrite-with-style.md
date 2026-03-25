@@ -10,8 +10,7 @@ description: "在不突破证据边界的前提下，将稿件改写为更接近
 
 1. 从 `$ARGUMENTS` 获取 article-slug，如未指定则查找最近的文章目录
 2. 读取 `articles/<slug>/topic_card.md`（获取 mode 信息）
-3. Standard 模式：读取 `articles/<slug>/article_raw.md` 作为输入
-4. Lite 模式：读取 `articles/<slug>/article.md` 作为输入
+3. 读取 `articles/<slug>/article_raw.md` 作为输入（standard 和 lite 模式相同）
 5. 读取 `style/voice_profile.md`
 6. 读取 `style/rewrite_pairs.md`
 
