@@ -10,26 +10,19 @@
 
 项目克隆后，需要完成以下配置：
 
-### 1. 填写文风画像
+### 1. 生成文风画像
 
-编辑 `style/voice_profile.md`，填写以下内容：
+准备 3-5 篇你自己写的文章，运行：
 
-- **整体风格**：基本语气、节奏、态度（如"理性而温和，口语化，尊重读者智商"）
-- **语言偏好**：常用词汇、避免的词汇、标点习惯
-- **结构偏好**：段落长度、开头风格、收尾风格
-- **禁忌**：不要做什么（如"不用感叹号制造惊讶感，不用流行语堆砌"）
+```
+/learn-style <文章路径1> <文章路径2> ...
+```
 
-### 2. 填写改写示例对
+系统会自动分析你的写作风格，生成 `style/voice_profile.md`（文风画像）和 `style/rewrite_pairs.md`（改写示例对）。
 
-编辑 `style/rewrite_pairs.md`，提供 5-10 组 before/after 示例：
+后续可随时用新文章重新运行 `/learn-style` 更新画像，系统会检查新旧分析是否一致，有矛盾时让你确认。
 
-- **Before**：典型 AI 输出
-- **After**：你改写后的版本
-- **关键改动**：改了什么、为什么改
-
-优先收集"AI 风格最不像你"的段落作为示例。
-
-> 未填写风格配置时，`/rewrite-with-style` 会使用通用清晰自然的科普风格。
+> 未生成风格配置时，`/rewrite-with-style` 会使用通用清晰自然的科普风格。
 
 ## 两种模式
 
@@ -131,6 +124,17 @@
 - Standard 前置：topic_card + evidence_map + outline，产出 `article_raw.md`
 - Lite 前置：topic_card，产出 `article_raw.md`
 - 只负责内容整合，不模仿用户风格
+
+### `/learn-style` — 文风学习
+
+```
+/learn-style <文章路径或URL...> [--reset]
+```
+
+- 从用户提供的文章中提取文风特征
+- 生成或更新 `style/voice_profile.md` 和 `style/rewrite_pairs.md`
+- 会审视每个特征是否适合目标文体（保留/注意/不迁移），结果需用户确认
+- 迭代更新时自动检测矛盾，矛盾点由用户裁决
 
 ### `/rewrite-with-style` — 风格改写
 
