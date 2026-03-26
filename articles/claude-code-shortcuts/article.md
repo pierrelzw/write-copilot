@@ -8,9 +8,11 @@
 
 ## 1. **输入与编辑**
 
-**Option+Enter —— 换行**
+**Option/Alt+Enter —— 换行**
 
-Claude Code 默认回车就是发送。想写个多行的提示词，按 Option+Enter 插入换行。终端不支持的话，`\` + Enter 是通用方案。
+Claude Code 默认回车就是发送。想写个多行的提示词，按 Option+Enter（Mac）或 Alt+Enter（Linux/Windows）插入换行。终端不支持的话，`\` + Enter 是通用方案。
+
+> 下文中 Option 系列快捷键，Linux/Windows 上对应的都是 Alt 键。
 
 **Ctrl+G —— 打开编辑器写长提示词**
 
@@ -31,8 +33,6 @@ Claude 答到一半，发现方向不对？Ctrl+C 立刻打断。已经输出的
 **Esc Esc（连按两次）—— 撤回上一步**
 
 比 Ctrl+C 更狠 —— 不只是打断，而是把上一轮对话直接撤回。Claude 改了文件但改错了？Esc Esc 可以恢复到修改前的状态。
-
-这个我真的是用了一个月才发现，之前每次改错都手动 `git checkout` 回去……
 
 **Option+P —— 切换模型**
 
@@ -82,14 +82,14 @@ Claude Code 每次改文件都要确认，觉得烦？Shift+Tab 在不同权限�
 **快捷键：**
 
 - Enter —— 发送消息
-- Option+Enter —— 换行
+- Option/Alt+Enter —— 换行
 - Ctrl+C —— 打断回答
 - Esc Esc —— 撤回上一步
 - Ctrl+G —— 用编辑器写提示词
 - Ctrl+V —— 粘贴图片
-- Option+P —— 切换模型
-- Option+O —— 切换快速模式
-- Option+T —— 切换深度思考
+- Option/Alt+P —— 切换模型
+- Option/Alt+O —— 切换快速模式
+- Option/Alt+T —— 切换深度思考
 - Shift+Tab —— 切换权限模式
 
 **常用命令：**
