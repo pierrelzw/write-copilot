@@ -80,7 +80,7 @@ project-root/
 
 ```
 Session A（内容生成）:
-  /brief → /evidence → /outline → /draft
+  /brief → /research → /outline → /draft
 
 Session B（风格改写）:
   /rewrite-with-style
@@ -150,7 +150,7 @@ article(<slug>): <skill> — <简短描述>
 示例：
 
 - `article(sleep-science): brief — 生成 topic card`
-- `article(sleep-science): evidence — 生成证据地图`
+- `article(sleep-science): research — 生成证据地图`
 - `article(sleep-science): rewrite — 风格改写完成`
 - `article(sleep-science): revise — 根据 review 修改表述强度`
 

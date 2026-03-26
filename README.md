@@ -43,7 +43,7 @@
 
 ```
 /brief <话题描述>        → 生成 topic_card.md（任务定义）
-/evidence                → 生成 evidence_map.md（证据地图）
+/research                → 生成 evidence_map.md（证据地图）
 /outline                 → 生成 outline.md（文章提纲）
 /draft                   → 生成 article_raw.md（内容初稿）
 ```
@@ -93,14 +93,15 @@
 - 系统会先提问澄清、展示建议版 topic_card，确认后写入文件
 - 产出：`articles/<slug>/topic_card.md`
 
-### `/evidence` — 证据地图
+### `/research` — 调研与证据整理
 
 ```
-/evidence [article-slug]
+/research [article-slug]
 ```
 
 - 仅 standard 模式使用
 - 前置：`topic_card.md` 已生成
+- 联网调研 + 来源核查，搭建事实框架
 - 将事实分为四级：共识较强 / 谨慎支持 / 争议中 / 证据不足
 - 产出：`articles/<slug>/evidence_map.md`
 

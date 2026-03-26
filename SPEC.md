@@ -57,7 +57,7 @@ MVP 采用统一 skill + 模式控制的方式，而不是为轻量模式和标�
 优先采用：
 
 - `/brief`
-- `/evidence`
+- `/research`
 - `/outline`
 - `/draft`
 - `/rewrite-with-style`
@@ -244,15 +244,16 @@ project-root/
 
 ---
 
-## 7.2 `/evidence`
+## 7.2 `/research`
 
 ### 目标
 
-整理事实与证据边界，输出 `evidence_map.md`。
+通过联网调研和来源核查，建立可信的事实框架，输出 `evidence_map.md`。
 
 ### 输入
 
 * `topic_card.md`
+* `evidence_rubric.md`（分级标准、来源可信度层级、强度判定规则）
 
 ### 输出
 
@@ -261,30 +262,30 @@ project-root/
 ### 仅在以下情况下运行
 
 * `mode = standard`
-* 或者用户明确要求显式输出 evidence 文件
+* 或者用户明确要求显式输出 evidence_map 文件
 
-### 核心要求
+### 核心流程
 
-至少区分：
+1. **Claim Inventory** — 从核心问题拆解为具体声明，编号、标注风险级别和搜索优先级
+2. **调研与初筛** — WebSearch 联网搜索，建立事实框架，用调研表整理来源
+3. **深核查 + 分级** — 对高风险和拟进入正文的结论做严格核查，按 rubric 分级
+4. **标注写作边界** — 可写强度（可落地句式）、越界表述清单（三列：越界表述/原因/替代）
+5. **陷阱自检** — 统计操纵、脱离语境、虚假对等、幸存者偏差、因果混淆
 
-* 共识较强
-* 谨慎支持
-* 争议中
-* 未知/证据不足
+### 执行约束
 
-对关键结论应标注：
-
-* 可写强度
-* 限定条件
-* 不应进入正文的内容
+* 先列声明再搜索，禁止发散搜索
+* 每个核心问题最多 3 轮搜索
+* 以"足以支撑可写强度"为停止标准
+* 搜不到 ≠ 不成立
 
 ### `evidence_map.md` 建议结构
 
-* 核心问题列表
-* 关键结论分级
-* 每项结论的证据状态
-* 推荐表达边界
-* 不宜写入正文的高风险表述
+* 搜索与验证摘要
+* 调研表（信息点、来源、来源类型、可信度梯队、是否进入正文、备注）
+* 核心问题与证据（含强度等级、时效标注、可写强度、关键来源、陷阱检查）
+* 越界表述清单（越界表述、原因、替代表述）
+* 证据缺口
 * 仍待确认的问题
 
 ---
@@ -418,7 +419,7 @@ project-root/
 review 不负责：
 
 * 自动调度回滚
-* 决定是否重跑 evidence / outline / draft
+* 决定是否重跑 research / outline / draft
 * 决定这篇文章最终是否结束
 
 review 只负责：
@@ -704,7 +705,7 @@ MVP 建议：
 ## 15.1 Standard 主链
 
 1. `/brief --mode standard|auto`
-2. `/evidence`
+2. `/research`
 3. `/outline`
 4. `/draft`
 5. `/rewrite-with-style`
@@ -732,7 +733,7 @@ MVP 建议：
 * 目录结构
 * `CLAUDE.md`
 * `/brief`
-* `/evidence`
+* `/research`
 * `/outline`
 * `/draft`
 * `/rewrite-with-style`
@@ -769,7 +770,7 @@ MVP 是否成功，不看“能不能自动写完”，而看以下几点：
 
 1. 是否能稳定跑通：
 
-   * brief → evidence → outline → draft → rewrite → review
+   * brief → research → outline → draft → rewrite → review
 
 2. review 是否真的能抓住最重要的问题，而不是泛泛评论
 

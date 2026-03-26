@@ -43,7 +43,7 @@ description: "回顾写作流程，提出系统级优化建议。用法：/retro
 ```markdown
 ### 建议 N：[简短标题]
 
-- **针对：** [/brief | /evidence | /outline | /draft | /rewrite-with-style | /review | evidence_rubric | review_checklist | failure_taxonomy]
+- **针对：** [/brief | /research | /outline | /draft | /rewrite-with-style | /review | evidence_rubric | review_checklist | failure_taxonomy]
 - **问题：** [具体发现了什么]
 - **建议修改：** [具体改什么、怎么改]
 - **预期效果：** [改了之后能避免什么]
