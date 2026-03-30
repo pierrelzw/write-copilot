@@ -31,6 +31,9 @@ project-root/
 │  ├─ voice_profile.md              # 用户文风画像
 │  ├─ rewrite_pairs.example.md      # 改写示例对模板
 │  └─ rewrite_pairs.md             # 改写示例对
+├─ scripts/
+│  ├─ format-md.sh                  # 排版格式化脚本
+│  └─ hook-format-md.sh             # PostToolUse hook 入口
 ├─ articles/
 │  └─ <article-slug>/
 │     ├─ topic_card.md              # 任务定义卡
@@ -42,6 +45,29 @@ project-root/
 └─ retrospectives/
    └─ YYYY-MM-DD_<topic>.md        # 回顾报告
 ```
+
+---
+
+## 2.5 排版格式化
+
+所有 `.md` 文件在 Write/Edit 后自动执行确定性排版格式化（通过 PostToolUse hook）。
+
+### 规则
+
+1. **破折号间距**：`——` 左右各加一个空格（`X——Y` → `X —— Y`）
+2. **引号间距**：引号外侧与相邻 CJK 字符之间加空格（`比如"推荐"` → `比如 "推荐"`）
+
+### 手动执行
+
+```bash
+scripts/format-md.sh file1.md [file2.md ...]
+```
+
+### 设计约束
+
+- 跳过 fenced code blocks 和 inline code
+- 幂等：重复执行结果不变
+- 仅处理排版，不改变内容
 
 ---
 

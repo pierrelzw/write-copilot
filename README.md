@@ -182,6 +182,9 @@ project-root/
 │  ├─ voice_profile.example.md      # 文风画像模板
 │  ├─ voice_profile.md              # 用户文风画像（由 /learn-style 生成，gitignored）
 │  └─ rewrite_pairs.md             # 改写示例对（由 /learn-style 生成，gitignored）
+├─ scripts/
+│  ├─ format-md.sh                  # 排版格式化脚本（破折号间距、引号间距）
+│  └─ hook-format-md.sh             # PostToolUse hook 入口
 ├─ articles/
 │  └─ <article-slug>/              # 每篇文章的全部产物
 └─ retrospectives/                  # 流程回顾报告
